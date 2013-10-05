@@ -11,9 +11,9 @@ Create your keymap
    * type - (String) - "reset" to reset or recolor your keymap else create a keymap
    * css  - (Object) - coloring attributes
       * key - Attribute of the keys
-        * color - Color of the letters
-        * background - Background color of the keys
-        * class - You can also add a class to every key, and style them with a stylesheet
+         * color - Color of the letters
+         * background - Background color of the keys
+         * class - You can also add a class to every key, and style them with a stylesheet
    * layout - (String) - Name of the layout file in the layouts directory
       * Default - "qwerty"
 
