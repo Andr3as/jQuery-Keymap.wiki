@@ -17,20 +17,36 @@ Create your keymap
    * layout - (String) - Name of the layout file in the layouts directory
       * Default - "qwerty"
 
+######Result
+* obj - {Object} - Dom object
+
 ####.deleteKeymap()
 Delete an existing keymap
 
+######Result
+* obj - {Object} - Dom object
+
 ####.createKeymap(opt)
 Equal to .keymap(opt) without a value for type
+
+######Result
+* obj - {Object} - Dom object
 
 ####.createShortcut(selector, keys, css, special)
 Call on a anchor tag to show a keybinding by hovering over or clicking on this.
 
 ######Parameters
-* selector - (Required) - Selector of the keymap
-* keys - (Required) - Array of keys for the keybinding
-  * Format:
-    * Number - keyCode of the key f.e. [88,89,90]
-    * String - Value of the key given in the layout f.e. ["ctrl","alt","f"]
-* css - Either a class to style the keybinging with a stylesheet **or** color for the font color and background for the background-color
-* special: Special selector, f.e. :last or :first
+* selector - (Required) - {String} - Selector of the keymap
+* keys - (Required) - {Array} - Array of keys for the keybinding
+    1. Format:
+    Number - keyCode of the key f.e. [88,89,90]
+    or String - Value of the key given in the layout f.e. ["ctrl","alt","f"]
+* css - (optional) - {Object} - Attributes to style the active keys
+    Either
+      * class - {String} - Class to add every active key, usable to style the keybinging with a stylesheet
+      * color - {String}/{Number} - Font color
+      * background - {String}/{Number} - Background color
+* special - (optional) - {String} - Special selector, f.e. :last or :first
+
+######Result
+* obj - {Object} - Dom object
