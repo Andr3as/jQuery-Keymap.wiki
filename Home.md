@@ -2,6 +2,7 @@
 Keymap uses jQuery to create a keymap in the given div
 
 ##[Create your own keymap layout](https://github.com/Andr3as/jQuery-Keymap/wiki/Layout)
+Missing a special layout. Create your own one!
 
 ##[Troubleshooting](https://github.com/Andr3as/jQuery-Keymap/wiki/Troubleshooting)
 Some common errors and their solutions.
