@@ -8,6 +8,10 @@ Every keymap layout is written in JSON and have to define the following elements
 Defines the maximum number of keys and white space of the keymap
 
 ###keys
+Array of rows
+
+###rows
+
 Array of keys
 
 ###key
